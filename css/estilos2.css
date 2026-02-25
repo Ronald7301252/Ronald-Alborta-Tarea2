@@ -1,0 +1,21 @@
+*{
+    padding: 25px;
+    margin: 10px;
+    background-color: yellow;
+}
+header{
+    background-color: aqua;
+}
+nav{
+    background-color: antiquewhite;
+}
+section{
+    background-color: aquamarine;
+}
+.cont2{
+    background-color: blueviolet;
+
+}
+footer{
+    background-color: brown;
+}

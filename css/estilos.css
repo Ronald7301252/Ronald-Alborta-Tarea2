@@ -1,0 +1,83 @@
+body{
+    background-color: rgb(187, 255, 0);
+}
+.padre{
+    background-color: yellow;
+    padding: 5px;
+}
+.titulo{
+    background-color: orange;
+    height: 30px;
+}
+.menu{
+    background-color: aqua;
+    height: 30px;
+}
+.padre{
+    background-color: white;
+    height: 800px;
+}
+.pie{
+    background-color: chocolate;
+    position: relative;
+    top: 250px;
+    
+}
+.nivel1{
+    background-color: rgb(0, 255, 21);
+    width: 80%;
+    position: relative;
+    top: 100px;
+    left: 100px;
+    height: 400px;
+    padding: 15px;
+    margin: 20px;
+}
+.nivel2{
+    background-color: fuchsia;
+    width: 350;
+    height: 325px;
+    padding: 15px;
+    margin: 20px;
+
+}
+.nivel3{
+    background-color: aquamarine;
+    width: 350;
+    height: 250px;
+    padding: 15px;
+    margin: 20px;
+
+}
+.nivel4{
+    background-color: rgb(28, 117, 233);
+    width: 40%;
+    height: 175px;
+    padding: 15px;
+    margin: 20px;
+    position: relative;
+    right: 50px;
+    left: 20px;
+
+}
+.nivel5{
+    background-color: rgb(28, 117, 233);
+    width: 40%;
+    height: 175px;
+    padding: 15px;
+    margin: 20px;
+    position: relative;
+    top: -225px;
+    right: 50px;
+    left: 700px;
+
+}
+
+
+h1{
+   text-align: center; 
+   font-size: 80px;
+   margin-top: 0px;
+
+ 
+}
